@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Floating Clock",
+  "version": "1.0.0",
+  "description": "A small, draggable clock that stays visible while you browse.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Floating Clock"
+  }
+}
